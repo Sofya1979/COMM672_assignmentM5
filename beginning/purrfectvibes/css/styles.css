@@ -1,0 +1,215 @@
+body {
+    background-color: #F2F2F2;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    line-height: 1.4em;
+    color: #333; /* Optional: Sets a default text color */
+    margin: 0;
+    /* Add padding to prevent content from being obscured by the sticky header */
+    padding-top: 110px; 
+}
+
+h1 {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 1.75em;
+    font-weight: bold;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.container {
+    width: 1200px;
+    max-width: 100%;
+    padding: 20px;
+    margin: auto;
+}
+
+a {
+    color: #b3679b;
+
+}
+.site-header {
+    position: sticky; /* Makes the header stick to the top */
+    top: 0; /* Sticks it to the very top of the viewport */
+    height: 110px; /* Specified height */
+    background-color: #F2F2F2;; /* Example background color */
+    padding: 20px;
+    z-index: 1000; /* Ensures the header is above other content */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Optional: adds subtle shadow */
+}
+
+.header-container {
+    display: flex; /* Uses flexbox for easy alignment of logo and nav */
+    justify-content: space-between; /* Pushes logo to the left, nav to the right */
+    align-items: center; /* Vertically centers the items */
+    height: 100%; /* Ensures the container fills the header height */
+    padding: 0 40px; /* Optional: adds some padding on the sides */
+}
+/* Logo Styling */
+.site-logo {
+    width: 300px; /* Adjusts the logo width as requested */
+    height: auto; /* Maintains aspect ratio */
+}
+
+/* Navigation Menu Styling */
+.main-nav ul {
+    list-style: none; /* Removes bullet points */
+    padding: 0;
+    margin: 0;
+    display: flex; /* Uses flexbox for horizontal list items */
+}
+
+.main-nav li {
+    margin-right: 20px; /* Margin between list items */
+}
+
+.main-nav li:last-child {
+    margin-right: 0; /* Removes margin from the last item to avoid extra space */
+}
+
+.main-nav a {
+    color: black; /* Link color*/
+    text-decoration: none; /* Removes underlines from links */
+    padding: 10px 0; /* Optional: adds padding for a larger clickable area */
+    display: block;
+    transition: color 0.3s ease; /* Smooth transition for hover effect */
+}
+ .main-nav a:hover {
+    color: #e6a563; /* Hover color */
+}
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+.hero {
+  /* Background color #FFCF83 */
+  background-color: #FFCF83;
+  /* Specific height added */
+  height: 80vh; 
+  /* Center items using flexbox */
+  display: flex;
+  justify-content: space-between;;
+  align-items: auto;
+  text-align: auto;
+  width: 100%;
+  gap: 150px;
+}
+ .hero-container{
+    display: inline-block; /* Allows elements to sit side-by-side and have a width */
+    width: 500px; /* Sets the required width */
+    /* Optional styling for visibility and appearance */
+    background-color: #FFCF83; 
+    margin: 40px; /* Adds spacing between blocks */
+    vertical-align: top; /* Optional: Aligns tops of blocks if heights vary */
+    text-align: left; /* Optional: Resets text alignment inside the block to left */
+    padding: 20px;   
+}
+.hero-container img {
+  height: 100%;
+  width: auto;
+  object-fit: cover; /* Обрезает, но заполняет область без искажений */
+}
+/* --- Button Styles --- */
+.button {
+  /* Radius 10px */
+  border-radius: 10px;
+  /* Background color #222e50 */
+  background-color: #222e50;
+  color: #ffffff;
+  padding: 15px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  /* Smooth transition for hover effect */
+  transition: all 0.3s ease;
+  /* Ensures border doesn't cause shift on hover */
+  border: 2px solid transparent; 
+  display: inline-block;
+  margin-top: 20px;
+}
+/* --- Button Hover State --- */
+.button:hover {
+  /* Border and font color #222e50 and transparent background */
+  background-color: transparent;
+  color: #222e50;
+  border: 2px solid #222e50;
+}
+/* --- Features Section (Example) --- */
+.features-container {
+  
+    text-align: center; /* Centers the inline-block elements inside the container */
+}
+
+.feature-block {
+  display: inline-block; /* Allows blocks to sit side-by-side and have a width */
+  width: 315px; /* The specified width */
+  padding: 20px; /* The specified padding */
+  margin: 20px; /* The specified margin */
+  /* Optional: add background, border, etc., for visibility */
+  background-color: white;
+  border: 1px solid #ccc;
+  vertical-align: top; /* Optional: ensures blocks align nicely at the top if they have different heights */
+}
+
+.testimonials {
+  /* Use text-align to center inline-block items */
+  text-align: center;
+  /* Optional: Background for the whole section */
+  padding: 40px 0;
+  background-color: #222e50;
+}
+
+.testimonial-block {
+  /* Set block width, padding, and margin */
+  width: 300px;
+  padding: 10px;
+  margin: 20px;
+  
+  /* Use inline-block for side-by-side alignment */
+  display: inline-block;
+  background-color: white;
+  /* Text styling for visibility against dark background */
+  color: #222e50;
+  /* text-align: left; */
+  vertical-align: bottom;
+  border-radius: 5px;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+.team-container {
+    text-align: center; /* Centers the inline-block child elements */
+}
+
+.team-block {
+    display: inline-block; /* Allows elements to sit side-by-side and have a width */
+    width: 210px; /* Sets the required width */
+    /* Optional styling for visibility and appearance */
+    background-color: #f0f0f0;
+    border: 1px solid #f0f0f0;
+    margin: 5px; /* Adds spacing between blocks */
+    vertical-align: top; /* Optional: Aligns tops of blocks if heights vary */
+    text-align: center; /* Optional: Resets text alignment inside the block to left */
+    padding: 10px;
+}
+.hidden-paragraph {
+    display: none;
+}
+
+.footer-container {
+  background-color: #D9D9D9; /* Background color */
+  padding: 20px;
+  text-align: center;
+}
+.footer-container img {
+  width: 35px; /* Adjust the width as needed */
+}
+
+    
